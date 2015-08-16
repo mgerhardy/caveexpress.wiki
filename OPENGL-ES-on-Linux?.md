@@ -1,1 +1,0 @@
-Is there a way to build this version having at one's disposal an opengles version of SDL2?
