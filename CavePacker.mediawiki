@@ -1,4 +1,7 @@
 ==About==
+
+[[File:https://github.com/mgerhardy/caveexpress/raw/master/contrib/assets/media/cavepacker/screenshot-microban3.png]]
+
 CavePacker is a sokoban game.
 It is a puzzle game where you have to move the packages onto their targets without getting stuck. The lesser steps you made for solving a level, the better.
 You may only push but not pull packages.
