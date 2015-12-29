@@ -1,6 +1,6 @@
 #### Requirements
 * [cmake](http://www.cmake.org) >= 2.8.7
-* gcc, clang or msvc as compiler
+* gcc, clang or msvc as compiler (C++11 support is needed)
 * [SDL2](http://www.libsdl.org) >= 2.0.3
 * [SDL2_mixer](http://www.libsdl.org) >= 2.0.0
 * [SDL2_net](http://www.libsdl.org) >= 2.0.0
