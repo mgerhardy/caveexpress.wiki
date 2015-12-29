@@ -1,9 +1,9 @@
 #Games
-[[CavePacker]]
-[[CaveExpress]]
+* [[CavePacker]]
+* [[CaveExpress]]
 
 #General
-[[Compilation]]
+* [[Compilation]]
 
 #Website
-[Homepage](http://www.caveproductions.org)
+* [Homepage](http://www.caveproductions.org)
