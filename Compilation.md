@@ -1,14 +1,14 @@
 #### Requirements
-* cmake >= 2.8.7
+* [cmake](http://www.cmake.org) >= 2.8.7
 * gcc, clang or msvc as compiler
-* SDL2 >= 2.0.3
-* SDL2_mixer
-* SDL2_net
-* SDL2_image
+* [SDL2](http://www.libsdl.org) >= 2.0.3
+* [SDL2_mixer](http://www.libsdl.org)
+* [SDL2_net](http://www.libsdl.org)
+* [SDL2_image](http://www.libsdl.org)
 * sqlite3
 * glm
-* lua >= 5.2
-* Box2D >= 2.3.0
+* [lua](http://www.lua.org) >= 5.2
+* [Box2D](https://github.com/erincatto/Box2D) >= 2.3.0
 * yajl (only if you compile tools)
 
 All external dependencies are also bundled. On systems like windows, you don't have to install any of the
