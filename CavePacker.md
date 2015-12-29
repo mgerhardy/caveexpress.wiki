@@ -1,6 +1,6 @@
-==About==
+###About
 
-[[File:https://github.com/mgerhardy/caveexpress/raw/master/contrib/assets/media/cavepacker/screenshot-microban3.png]]
+![Media](https://github.com/mgerhardy/caveexpress/raw/master/contrib/assets/media/cavepacker/screenshot-microban3.png)
 
 CavePacker is a sokoban game.
 It is a puzzle game where you have to move the packages onto their targets without getting stuck. The lesser steps you made for solving a level, the better.
@@ -12,8 +12,8 @@ Btw.: Did I mention that this is a sokoban game that even supports network based
 
 The multiplayer maps were all created by me and are released in the Public Domain.
 
-==Installation==
+###Installation
 
-==Creating new maps==
+###Creating new maps
 
 CavePacker includes a map editor. You can start it by executing it via "cavepacker -ui_push editor"
