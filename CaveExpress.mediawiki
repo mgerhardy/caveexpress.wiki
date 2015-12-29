@@ -1,4 +1,4 @@
-==About==
+###About
 ![Media](https://github.com/mgerhardy/caveexpress/raw/master/contrib/assets/media/caveexpress/950x500.png)
 
 CaveExpress is a classic 2D platformer with physics-based gameplay
@@ -12,6 +12,6 @@ Features:
 * Built-in mapeditor
 * Physics-based gameplay
 
-==Installation==
+###Installation
 
-==Creating new maps==
+###Creating new maps
