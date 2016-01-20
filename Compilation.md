@@ -121,3 +121,15 @@ or simply
 or simply
 
 * ./contrib/scripts/osx.sh
+
+#### Compile for SteamLink
+* install steamlink sdk (https://github.com/ValveSoftware/steamlink-sdk) and source the env vars.
+* mkdir build-steamlink
+* cd build-steamlink
+* cmake .. -DCMAKE_TOOLCHAIN_FILE=../cmake/toolchains/steamlink.cmake
+* make install
+* copy the build-steamlink/steamlink folders onto your usb stick to \steamlink\apps and restart your steamlink device
+
+or simply
+
+* ./contrib/scripts/steamlink.sh
