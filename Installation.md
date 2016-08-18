@@ -1,5 +1,7 @@
 #Nightly builds
 * [Windows](https://ci.appveyor.com/project/mgerhardy/caveexpress/build/artifacts)
+
+#Linux distributions
 * Debian: apt-get install caveexpress cavepacker
 
 #Local builds
