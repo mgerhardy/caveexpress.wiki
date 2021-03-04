@@ -8,7 +8,7 @@
 * sqlite3
 * glm
 * [lua](http://www.lua.org) >= 5.2
-* [Box2D](https://github.com/erincatto/Box2D) >= 2.3.0
+* [Box2D](https://github.com/erincatto/Box2D) >= 2.4.1
 * yajl (only if you compile tools)
 
 All external dependencies are also bundled. On systems like windows, you don't have to install any of the
